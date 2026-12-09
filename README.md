@@ -1,4 +1,4 @@
-<h1>Hi there, this is Bernat <a href="https://www.linkedin.com/in/bernatescarra/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white" /></a></h1>
+<h1>Hi there, this is Bernat</h1>
 
 I'm a senior frontend engineer in Barcelona. I build the hard parts of React and TypeScript apps, like data grids, a timeline video editor and a design system that product teams ship with. I also lead the frontend guild and build the tooling it works with, such as monorepos and Claude Code skills.
 
